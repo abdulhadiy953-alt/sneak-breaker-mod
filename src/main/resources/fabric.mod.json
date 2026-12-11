@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "sneakbreaker",
+  "version": "${version}",
+  "name": "Sneak Breaker",
+  "description": "Sneak, look at a block, and press a keybind to break it!",
+  "authors": [
+    "MyFirstMod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.myfirstmod.SneakBreakerMod"
+    ],
+    "client": [
+      "com.myfirstmod.SneakBreakerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
